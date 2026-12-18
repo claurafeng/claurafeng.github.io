@@ -82,7 +82,7 @@ redirect_from:
 
   <div class="cv-item">
     <div class="cv-item-header">
-      <p class="edu-degree">B.S. in Business — Computing & Data Science and Management & Organizations</p>
+      <p class="edu-degree">B.S. in Business — AI, Computing, & Data Science and Management & Organizations</p>
       <span class="cv-item-date">Expected 2028</span>
     </div>
     <p class="edu-school">New York University</p>
