@@ -338,7 +338,7 @@ gas &lt;- <span class="fn">read.csv</span>(<span class="string">"NaturalGas.csv"
 
 <hr>
 
-<div class="section-block"><h2>Summary for a Non-Technical Manager</h2></div>
+<div class="section-block"><h2>Summary</h2></div>
 
 <p>This model predicts gas usage far better than a simple average of past usage. A basic average treats every month the same, but gas demand swings sharply with the weather: it is high in the cold of winter and low in the heat of summer. The model accounts for three drivers: the <strong>month</strong>, the <strong>outdoor temperature</strong>, and <strong>last year's usage in the same month</strong>, which also adjusts for long-term growth. Each of these is statistically reliable, so the relationships are not due to chance. Together they explain <strong>97.8%</strong> of the variation in gas consumption, which makes the model a much more precise and dependable tool for utility planning than a standard average.</p>
 
