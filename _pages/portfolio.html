@@ -106,55 +106,91 @@ collection: none
   color: #1a7ea0;
   margin: 2px 2px 0 0;
 }
+.subcategory {
+  margin-top: 1.75rem;
+}
+.subcategory h3.sub-title {
+  margin: 0 0 0.2rem 0;
+  font-size: 1.15em;
+  padding-left: 0.6rem;
+  border-left: 3px solid #52adc8;
+}
+.subcategory .category-desc {
+  margin-bottom: 1rem;
+  padding-left: 0.6rem;
+}
 </style>
 
-<div class="portfolio-category" id="regression">
-  <h2>Regression</h2>
-  <p class="category-desc">Projects involving linear, logistic, or other regression-based modeling.</p>
-  <div class="project-grid">
-    <div class="project-card">
-      <img src="/images/charities_rating_pic.png" alt="Charity Navigator Logo">
-      <div class="project-card-body">
-        <h3><a href="/portfolio/charity_rating/">Charity Rating</a></h3>
-        <p>This project analyzes how strongly related a charity's overall rating is with its accountability & transparency score and whether or not audited financial statements are provided on the charity's website.</p>
-        <span class="tag">R / RStudio</span>
-        <span class="tag">Scatterplot</span>
-        <span class="tag">Correlation Analysis</span>
+<div class="portfolio-category" id="general-linear-model">
+  <h2>General Linear Model</h2>
+  <p class="category-desc">Projects built on the general linear model, which includes both regression (numeric predictors) and ANOVA (group comparisons).</p>
+
+  <div class="subcategory" id="regression">
+    <h3 class="sub-title">Regression</h3>
+    <p class="category-desc">Projects involving linear, logistic, or other regression-based modeling.</p>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="/images/charities_rating_pic.png" alt="Charity Navigator Logo">
+        <div class="project-card-body">
+          <h3><a href="/portfolio/charity_rating/">Charity Rating</a></h3>
+          <p>This project analyzes how strongly related a charity's overall rating is with its accountability & transparency score and whether or not audited financial statements are provided on the charity's website.</p>
+          <span class="tag">R / RStudio</span>
+          <span class="tag">Scatterplot</span>
+          <span class="tag">Correlation Analysis</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="/images/federal_reserve_bank_of_st_louis.jpg" alt="Federal Reserve Bank of Saint Louis Logo">
+        <div class="project-card-body">
+          <h3><a href="/portfolio/economic_condition_effects_on_labor_force/">Effects of Economic Conditions on Labor Force Participation</a></h3>
+          <p>This project determines whether and how economic conditions (as measured by civilian unemployment rate) predict the percentage of people who join the labor force through an econometric analysis of the US from 1980–2025.</p>
+          <span class="tag">R / RStudio</span>
+          <span class="tag">Histogram</span>
+          <span class="tag">Scatterplot</span>
+          <span class="tag">Correlation Analysis</span>
+          <span class="tag">Simple Regression</span>
+          <span class="tag">Residual Analyses</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="/images/ames_iowa.jpg" alt="Aerial view of downtown Ames, Iowa" style="object-fit: cover; padding: 0;">
+        <div class="project-card-body">
+          <h3><a href="/portfolio/ames_housing_prices/">Predicting Home Sale Prices with Multiple Regression</a></h3>
+          <p>This project predicts a home's sale price from its full bathrooms, living area, and fireplace status using the Ames Housing dataset, after transforming the data to meet regression assumptions.</p>
+          <span class="tag">R / RStudio</span>
+          <span class="tag">Multiple Regression</span>
+          <span class="tag">Log Transformation</span>
+          <span class="tag">Residual Analysis</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="/images/natural_gas.jpg" alt="Natural gas pipeline" style="object-fit: cover; padding: 0;">
+        <div class="project-card-body">
+          <h3><a href="/portfolio/natural_gas_forecasting/">Forecasting US Natural Gas Consumption</a></h3>
+          <p>This project builds a three-variable regression model to forecast monthly US natural gas consumption, using the month, temperature, and last year's usage to explain about 98% of the variation.</p>
+          <span class="tag">R / RStudio</span>
+          <span class="tag">Multiple Regression</span>
+          <span class="tag">Log Transformation</span>
+          <span class="tag">Lagged Variable</span>
+        </div>
       </div>
     </div>
-    <div class="project-card">
-      <img src="/images/federal_reserve_bank_of_st_louis.jpg" alt="Federal Reserve Bank of Saint Louis Logo">
-      <div class="project-card-body">
-        <h3><a href="/portfolio/economic_condition_effects_on_labor_force/">Effects of Economic Conditions on Labor Force Participation</a></h3>
-        <p>This project determines whether and how economic conditions (as measured by civilian unemployment rate) predict the percentage of people who join the labor force through an econometric analysis of the US from 1980–2025.</p>
-        <span class="tag">R / RStudio</span>
-        <span class="tag">Histogram</span>
-        <span class="tag">Scatterplot</span>
-        <span class="tag">Correlation Analysis</span>
-        <span class="tag">Simple Regression</span>
-        <span class="tag">Residual Analyses</span>
-      </div>
-    </div>
-    <div class="project-card">
-      <img src="/images/ames_iowa.jpg" alt="Aerial view of downtown Ames, Iowa" style="object-fit: cover; padding: 0;">
-      <div class="project-card-body">
-        <h3><a href="/portfolio/ames_housing_prices/">Predicting Home Sale Prices with Multiple Regression</a></h3>
-        <p>This project predicts a home's sale price from its full bathrooms, living area, and fireplace status using the Ames Housing dataset, after transforming the data to meet regression assumptions.</p>
-        <span class="tag">R / RStudio</span>
-        <span class="tag">Multiple Regression</span>
-        <span class="tag">Log Transformation</span>
-        <span class="tag">Residual Analysis</span>
-      </div>
-    </div>
-    <div class="project-card">
-      <img src="/images/natural_gas.jpg" alt="Natural gas pipeline" style="object-fit: cover; padding: 0;">
-      <div class="project-card-body">
-        <h3><a href="/portfolio/natural_gas_forecasting/">Forecasting US Natural Gas Consumption</a></h3>
-        <p>This project builds a three-variable regression model to forecast monthly US natural gas consumption, using the month, temperature, and last year's usage to explain about 98% of the variation.</p>
-        <span class="tag">R / RStudio</span>
-        <span class="tag">Multiple Regression</span>
-        <span class="tag">Log Transformation</span>
-        <span class="tag">Lagged Variable</span>
+  </div>
+
+  <div class="subcategory" id="anova">
+    <h3 class="sub-title">ANOVA</h3>
+    <p class="category-desc">Projects comparing group means using one-way, two-way, or other ANOVA designs.</p>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="/images/ads_interaction_plot.png" alt="Line graph of average newspaper ad responses by day and section">
+        <div class="project-card-body">
+          <h3><a href="/portfolio/newspaper_ad_responses_anova/">Newspaper Ad Responses by Day and Section</a></h3>
+          <p>This group project uses a two-way ANOVA to test how ad responses vary by day of the week and newspaper section, finding a very large interaction and mapping the best combinations.</p>
+          <span class="tag">R / RStudio</span>
+          <span class="tag">Two-Way ANOVA</span>
+          <span class="tag">Interaction Effects</span>
+          <span class="tag">Post Hoc Tests</span>
+        </div>
       </div>
     </div>
   </div>
