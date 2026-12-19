@@ -163,22 +163,22 @@ author_profile: true
   <span class="badge badge-gray">Ames Housing Dataset</span>
 </div>
 
----
-
+<hr>
 <div class="section-block"><h2>Overview</h2></div>
 
-This project builds a multiple regression model to predict a home's **sale price** from its physical features using the Ames Housing dataset, which records residential home sales in Ames, Iowa. Much of the work is in **preparing the data**: deciding which variables are suitable for regression, recoding a count into a binary variable, and transforming skewed variables so that the model's assumptions are met. The final model predicts the natural log of sale price from the **number of full bathrooms**, the **gross living area**, and **whether the home has a fireplace**.
+<p>This project builds a multiple regression model to predict a home's <strong>sale price</strong> from its physical features using the Ames Housing dataset, which records residential home sales in Ames, Iowa. Much of the work is in <strong>preparing the data</strong>: deciding which variables are suitable for regression, recoding a count into a binary variable, and transforming skewed variables so that the model's assumptions are met. The final model predicts the natural log of sale price from the <strong>number of full bathrooms</strong>, the <strong>gross living area</strong>, and <strong>whether the home has a fireplace</strong>.</p>
 
-Three questions guided the analysis:
-1. Is the overall model statistically significant, and how much of the variation in sale price does it explain?
-2. How is each feature associated with sale price, holding the other features constant?
-3. Which feature makes the most important *unique* contribution, and does the model's residual plot show that a linear model is appropriate?
+<p>Three questions guided the analysis:</p>
+<ol>
+  <li>Is the overall model statistically significant, and how much of the variation in sale price does it explain?</li>
+  <li>How is each feature associated with sale price, holding the other features constant?</li>
+  <li>Which feature makes the most important <em>unique</em> contribution, and does the model's residual plot show that a linear model is appropriate?</li>
+</ol>
 
----
-
+<hr>
 <div class="section-block"><h2>Data</h2></div>
 
-The dataset contains **2,930 home sales** from Ames, Iowa. The variables used in this analysis are:
+<p>The dataset contains <strong>2,930 home sales</strong> from Ames, Iowa. The variables used in this analysis are:</p>
 
 <table class="var-table">
   <thead>
@@ -227,8 +227,7 @@ The dataset contains **2,930 home sales** from Ames, Iowa. The variables used in
   <a class="ds-btn" href="https://docs.google.com/spreadsheets/d/1bAP1Dvipu9L9SDPxNXuE13pG48cIVFTG5BcN682rXaU/edit?gid=651502341#gid=651502341" target="_blank">View Dataset →</a>
 </div>
 
----
-
+<hr>
 <div class="section-block"><h2>Step-by-Step Analysis in R</h2></div>
 
 <div class="step-list">
@@ -373,8 +372,7 @@ ames$Predicted &lt;- <span class="fn">fitted</span>(model)
 
 </div>
 
----
-
+<hr>
 <div class="section-block"><h2>Results</h2></div>
 
 <div class="stats-grid">
@@ -425,10 +423,9 @@ ames$Predicted &lt;- <span class="fn">fitted</span>(model)
   <p>Gross living area (ln_GrLivArea) makes the most important unique contribution to the model. Its semi-partial correlation with ln_SalePrice is 0.342, higher than Has_Fireplace (0.203) and Full.Bath (0.147). The semi-partial correlation removes the effect of the other predictors from the predictor only, which isolates what each variable adds on its own.</p>
 </div>
 
----
-
+<hr>
 <div class="section-block"><h2>Summary</h2></div>
 
-A home's **size** is the strongest driver of its sale price in this model: gross living area makes the largest unique contribution, and a 1% larger home is associated with a roughly 0.62% higher price. Additional full bathrooms and the presence of a fireplace are each associated with **higher** sale prices as well. Together the three features explain about **58%** of the variance in log sale price, and the residual plot supports a linear model. The remaining ~42% of variance is due to factors not in the model, such as neighborhood, overall quality and condition, and a few unusually low-priced sales that merit further investigation.
+<p>A home's <strong>size</strong> is the strongest driver of its sale price in this model: gross living area makes the largest unique contribution, and a 1% larger home is associated with a roughly 0.62% higher price. Additional full bathrooms and the presence of a fireplace are each associated with <strong>higher</strong> sale prices as well. Together the three features explain about <strong>58%</strong> of the variance in log sale price, and the residual plot supports a linear model. The remaining ~42% of variance is due to factors not in the model, such as neighborhood, overall quality and condition, and a few unusually low-priced sales that merit further investigation.</p>
 
----
+<hr>
